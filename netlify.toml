@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# No environment variables needed. Netlify AI Gateway injects provider
+# credentials at runtime after the first production deploy.
+# Do NOT set OPENAI_API_KEY yourself — that bypasses the gateway.
